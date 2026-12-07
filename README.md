@@ -32,7 +32,7 @@ J2EE e-commerce web app for browsing, carting, and ordering spirits — Java Ser
 - **Accounts** — register,login, logout, profile/dashboard, password forget/reset, profile updates
 - **Catalogue** — categories (Whisky, Vodka, Rum, Gin, Beer, Wine, Brandy, Tequila), search/browse, curated home shelves
 - **Wishlist** — save favourites (`/wishlist`, `/favourite`)
-- **Cart & checkout** — add/update/remove items, buy-now, payment record per orders
+- **Cart & checkout** — add/update/remove items, buy-now, payment record per orderss
 - **Orders** — order history and detail videos.
 
 - **Rare collection** — curated collector bottle
